@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body >
+
+    <div style="background-image: url(./Image.png);">
+
+    <header class=" text-white flex  justify-between items-center py-7">
+        <img  class="h-15 pl-10" src="./logo.png" alt="">
+        <nav class="flex">
+            <ul class="flex px-40 pr-70 gap-5 items-center">
+                <li><a href="#" class="hover:text-gray-200">Home</a></li>
+                <li><a href="#" class="hover:text-gray-200">About</a></li>
+                <li><a href="#" class="hover:text-gray-200">Features</a></li>
+                <li><a href="#" class="hover:text-gray-200">Contact</a></li>
+            </ul>
+            <div class="flex mx-10 gap-5">
+                <img class="h-8"  src="./cart.png" alt="">
+                <button class="bg-green-500 w-20 rounded font-bold"><a href="">Sign Up</a></button>
+            </div>
+        </nav>
+    </header>
+
+    <hero-section class="flex justify-between">
+       <div class="text-white pl-10 pt-20">
+        <h1 class="text-6xl pt-20 text-green-500 font-bold font-serif ">Wecome Our Resturent</h1>
+        <p class="pt-7">Success does not come overnight; it requires patience, <br>
+             hard work, and consistency. Every small effort we make <br>
+             today builds the foundation for a better tomorrow</p>
+       </div>
+         <img class="h-150"  src="./grocery-image.png" alt="">
+        </div>
+    </hero-section>
+
+    </div>
+    
+
+  <!-- Tabs -->
+  <div class="flex justify-center mb-10 space-x-10 border-b border-gray-200 pt-20">
+    <div class="pb-2 border-b-4 border-yellow-400 text-yellow-500 font-semibold flex items-center space-x-2 cursor-pointer">
+      <span>☕</span>
+      <span>Popular <br /> Breakfast</span>
+    </div>
+    <div class="pb-2 text-gray-600 font-semibold flex items-center space-x-2 cursor-pointer">
+      <span>🍔</span>
+      <span>Special <br /> Launch</span>
+    </div>
+    <div class="pb-2 text-gray-600 font-semibold flex items-center space-x-2 cursor-pointer">
+      <span>🍽️</span>
+      <span>Lovely <br /> Dinner</span>
+    </div>
+  </div>
+
+  <!-- Menu Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+    
+    <!-- Menu Item -->
+    <div class="flex items-center space-x-4">
+      <img src="https://i.pinimg.com/736x/1f/1a/23/1f1a23efff18d81857c275b0fee6a612.jpg" alt="Chicken Burger" class="w-20 h-20 object-cover rounded" />
+      <div class="flex-1">
+        <h3 class="text-lg font-bold">Pasta</h3>
+        <p class="text-sm text-gray-500">Baasto Talyaani ah oo leh suugo hilib ah.</p>
+      </div>
+      <span class="text-yellow-500 font-bold text-lg">$20</span>
+    </div>
+
+    <!-- Repeat items with different images as needed -->
+    <div class="flex items-center space-x-4">
+      <img src="https://i.pinimg.com/1200x/33/23/c4/3323c4dc60d03f54f2490d8fa9bb3d62.jpg" alt="Fresh meet" class="w-20 h-20 object-cover rounded" />
+      <div class="flex-1">
+        <h3 class="text-lg font-bold">Fresh meet</h3>
+        <p class="text-sm text-gray-500">Ipsum ipsum clita erat amet dolor justo diam</p>
+      </div>
+      <span class="text-yellow-500 font-bold text-lg">$15</span>
+    </div>
+
+    <div class="flex items-center space-x-4">
+      <img src="https://i.pinimg.com/736x/5c/79/00/5c79007d87cee68852045fe1722fd8ac.jpg" alt="Pizza" class="w-20 h-20 object-cover rounded" />
+      <div class="flex-1">
+        <h3 class="text-lg font-bold">Pizza</h3>
+        <p class="text-sm text-gray-500">Cunto caalami ah oo caan ah dhammaan</p>
+      </div>
+      <span class="text-yellow-500 font-bold text-lg">$30</span>
+    </div>
+
+    <div class="flex items-center space-x-4">
+      <img src="https://i.pinimg.com/1200x/ea/30/80/ea308047cb58f0310c6afa5ecdf450b9.jpg" alt="Chicken Burger" class="w-20 h-20 object-cover rounded" />
+      <div class="flex-1">
+        <h3 class="text-lg font-bold">Grilled Chicken with Rice</h3>
+        <p class="text-sm text-gray-500">Digaag la shiilay oo la dhajiyay rooti khafiif </p>
+      </div>
+      <span class="text-yellow-500 font-bold text-lg">$15</span>
+    </div>
+
+    <div class="flex items-center space-x-4">
+      <img src="https://i.pinimg.com/1200x/44/52/2f/44522ffb3bf8e6a68fa831819641941e.jpg" alt="Chicken Burger" class="w-20 h-20 object-cover rounded" />
+      <div class="flex-1">
+        <h3 class="text-lg font-bold">Chicken Burger</h3>
+        <p class="text-sm text-gray-500">Burger digaag la shiilay ama la dubay</p>
+      </div>
+      <span class="text-yellow-500 font-bold text-lg">$11</span>
+    </div>
+
+    <div class="flex items-center space-x-4">
+      <img src="https://i.pinimg.com/736x/c8/8d/81/c88d8163d4092de8e10c79212f2a9011.jpg" alt="Chicken Burger" class="w-20 h-20 object-cover rounded" />
+      <div class="flex-1">
+        <h3 class="text-lg font-bold">Chicken Burger</h3>
+        <p class="text-sm text-gray-500">Kalluun la shiilay oo la socda baradho shiilan.</p>
+      </div>
+      <span class="text-yellow-500 font-bold text-lg">$20</span>
+    </div>
+
+  </div>
+
+
+  <!--  -->
+
+  <section class="bg-gray-100 py-16 px-6">
+  <div class="max-w-4xl mx-auto">
+    <!-- Heading -->
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-gray-800 mb-4">Contact Us</h2>
+      <p class="text-gray-600">Have any questions or feedback? Reach out to us anytime!</p>
+    </div>
+
+    <!-- Contact Form and Info -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      
+      <!-- Contact Form -->
+      <form class="bg-white p-6 rounded shadow-md space-y-4">
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Name</label>
+          <input type="text" placeholder="Your Name" class="mt-1 w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Email</label>
+          <input type="email" placeholder="Your Email" class="mt-1 w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Message</label>
+          <textarea rows="4" placeholder="Your Message" class="mt-1 w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-yellow-400"></textarea>
+        </div>
+        <button type="submit" class="bg-yellow-500 text-white px-6 py-2 rounded hover:bg-yellow-600 transition">Send Message</button>
+      </form>
+
+      <!-- Contact Info -->
+      <div class="space-y-6">
+        <div class="flex items-center space-x-4">
+          <span class="text-yellow-500 text-xl">📞</span>
+          <span class="text-gray-700">+252 61 2137190/span>
+        </div>
+        <div class="flex items-center space-x-4">
+          <span class="text-yellow-500 text-xl">✉️</span>
+          <span class="text-gray-700">info@mohamett.com</span>
+        </div>
+        <div class="flex items-center space-x-4">
+          <span class="text-yellow-500 text-xl">📍</span>
+          <span class="text-gray-700">Mogadishu, Somalia</span>
+        </div>
+
+        <!-- Optional Map -->
+        <iframe class="w-full h-48 rounded border-0"
+          src="https://maps.google.com/maps?q=mogadishu&t=&z=13&ie=UTF8&iwloc=&output=embed"
+          allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+
+<footer class="bg-gray-900 text-white py-10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+    
+    <!-- About Section -->
+    <div>
+      <h3 class="text-xl font-bold mb-4">My website</h3>
+      <p class="text-gray-400">
+        Ku soo dhawoow Maqaayadda grocery Halka dhadhanka iyo dhaqanka Soomaaliyeed ay kulmaan!
+      </p>
+    </div>
+
+    <!-- Links Section -->
+    <div>
+      <h4 class="text-lg font-semibold mb-4">My website</h4>
+      <ul class="space-y-2">
+        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+        <li><a href="#" class="text-gray-400 hover:text-white transition">About</a></li>
+        <li><a href="#" class="text-gray-400 hover:text-white transition">Features</a></li>
+        <li><a href="#" class="text-gray-400 hover:text-white transition">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Media Section -->
+    <div>
+      <h4 class="text-lg font-semibold mb-4">Nagala soo xariir</h4>
+      <div class="flex space-x-4">
+        <a href="#" class="text-gray-400 hover:text-blue-500 transition">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+        <a href="#" class="text-gray-400 hover:text-blue-400 transition">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="#" class="text-gray-400 hover:text-pink-500 transition">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="#" class="text-gray-400 hover:text-blue-600 transition">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="mt-10 border-t border-gray-700 pt-4 text-center text-sm text-gray-500">
+    &copy; 2025 My website.
+  </div>
+</footer>
+
+
+</body>
+</html>
